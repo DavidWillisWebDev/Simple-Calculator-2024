@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type = "text/javascript" src="calculatorFunctions.js"></script>
+  </head>
+  <body>
+    <div class = "container">
+      <div class = "calculator">
+        <!-- number display -->
+        <div class = "numberDisplay" id = "total"> 0 </div>
+        <!-- buttons -->
+        <div class = "row">
+          <button type = "button" onclick = "reset()"> AC </button>
+          <button type = "button" onclick = "percentage()"> % </button>
+          <button type = "button" onclick = "setOperation('/')"> ÷ </button>
+          <button type = "button" onclick = "backspace()"> « </button>
+        </div>
+        <div class = "row">
+          <button type = "button" onclick = "placeDigit(7)"> 7 </button>
+          <button type = "button" onclick = "placeDigit(8)"> 8 </button>
+          <button type = "button" onclick = "placeDigit(9)"> 9 </button>
+          <button type = "button" onclick = "setOperation('*')"> X </button>
+        </div>
+        
+        <div class = "row">
+          <button type = "button" onclick = "placeDigit(4)"> 4 </button>
+          <button type = "button" onclick = "placeDigit(5)"> 5 </button>
+          <button type = "button" onclick = "placeDigit(6)"> 6 </button>
+          <button type = "button" onclick = "setOperation('-')"> - </button>
+        </div>
+        <div class = "row">
+          <button type = "button" onclick = "placeDigit(1)"> 1 </button>
+          <button type = "button" onclick = "placeDigit(2)"> 2 </button>
+          <button type = "button" onclick = "placeDigit(3)"> 3 </button>
+          <button type = "button" onclick = "setOperation('+')"> + </button>
+        </div>
+        <div class = "row">
+          <button type = "button" onclick = "switchSign()"> +/- </button>
+          <button type = "button" onclick = "placeDigit(0)"> 0 </button>
+          <button type = "button" onclick = "addDecimal()"> . </button>
+          <button type = "button" onclick = "getTotal()"> = </button>
+        </div>
+      </div>
+    </div>
+    </body>
+    
+    
+    </html>
